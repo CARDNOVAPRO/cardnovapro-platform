@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+      <defs>
+        <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#111529"/>
+          <stop offset="1" stop-color="#2b315a"/>
+        </linearGradient>
+        <radialGradient id="glow">
+          <stop offset="0" stop-color="#8a7cf2" stop-opacity=".75"/>
+          <stop offset="1" stop-color="#8a7cf2" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="1000" height="620" fill="url(#bg)"/>
+      <circle cx="790" cy="95" r="260" fill="url(#glow)" opacity=".75"/>
+      <circle cx="125" cy="545" r="280" fill="url(#glow)" opacity=".35"/>
+      <path d="M0 470 C220 380 380 570 620 440 C760 364 890 392 1000 352 V620 H0Z" fill="#080c14" opacity=".38"/>
+      
+          <g transform="translate(420 55)">
+            <circle cx="150" cy="104" r="60" fill="#a96f55"/>
+            <path d="M92 104 C99 39, 199 32, 209 103 C188 75, 119 67, 92 104" fill="#25212a"/>
+            <path d="M70 215 C92 175, 208 175, 230 215 L259 365 L41 365 Z" fill="#1c2941"/>
+            <path d="M126 183 L150 235 L175 183" fill="#fff"/>
+            <path d="M150 235 L132 306 L150 326 L168 306 Z" fill="#6c79d9"/>
+            <rect x="250" y="125" width="116" height="174" rx="13" fill="#202737" stroke="#7180a8" stroke-width="4"/>
+            <rect x="265" y="144" width="86" height="12" rx="6" fill="#4f5b77"/>
+            <rect x="265" y="171" width="64" height="8" rx="4" fill="#38445e"/>
+            <rect x="265" y="193" width="78" height="8" rx="4" fill="#38445e"/>
+            <rect x="265" y="226" width="42" height="42" rx="8" fill="#8a7cf2"/>
+          </g>
+      <g transform="translate(58 78)">
+        <rect width="320" height="46" rx="23" fill="#fff" opacity=".1"/>
+        <text x="22" y="30" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="2">SERVICIOS PROFESIONALES</text>
+        <text x="0" y="104" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="800">Servicios profesionales</text>
+        <text x="0" y="145" fill="#d8deea" font-family="Arial,Helvetica,sans-serif" font-size="20">Presentación y seguimiento</text>
+      </g>
+    </svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+      <defs>
+        <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#0e1821"/>
+          <stop offset="1" stop-color="#183f54"/>
+        </linearGradient>
+        <radialGradient id="glow">
+          <stop offset="0" stop-color="#47bde8" stop-opacity=".75"/>
+          <stop offset="1" stop-color="#47bde8" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="1000" height="620" fill="url(#bg)"/>
+      <circle cx="790" cy="95" r="260" fill="url(#glow)" opacity=".75"/>
+      <circle cx="125" cy="545" r="280" fill="url(#glow)" opacity=".35"/>
+      <path d="M0 470 C220 380 380 570 620 440 C760 364 890 392 1000 352 V620 H0Z" fill="#080c14" opacity=".38"/>
+      
+          <g transform="translate(420 55)">
+            <circle cx="150" cy="100" r="62" fill="#b97a62"/>
+            <path d="M90 99 C94 30, 202 20, 211 97 C184 70, 131 59, 90 99" fill="#30241f"/>
+            <path d="M80 215 C101 174, 196 173, 220 215 L250 365 L50 365 Z" fill="#f3f5f7"/>
+            <path d="M127 182 L150 242 L174 182" fill="#4e7fbd"/>
+            <path d="M99 221 C72 255, 78 310, 104 333" fill="none" stroke="#55748f" stroke-width="10"/>
+            <path d="M201 221 C229 255, 222 310, 198 333" fill="none" stroke="#55748f" stroke-width="10"/>
+            <circle cx="102" cy="334" r="17" fill="none" stroke="#55748f" stroke-width="8"/>
+            <circle cx="199" cy="334" r="17" fill="none" stroke="#55748f" stroke-width="8"/>
+          </g>
+      <g transform="translate(58 78)">
+        <rect width="320" height="46" rx="23" fill="#fff" opacity=".1"/>
+        <text x="22" y="30" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="2">CONSULTORIOS</text>
+        <text x="0" y="104" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="800">Consultorios</text>
+        <text x="0" y="145" fill="#d8deea" font-family="Arial,Helvetica,sans-serif" font-size="20">Perfil, horarios y solicitudes</text>
+      </g>
+    </svg>

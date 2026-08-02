@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+      <defs>
+        <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#23160b"/>
+          <stop offset="1" stop-color="#51321a"/>
+        </linearGradient>
+        <radialGradient id="glow">
+          <stop offset="0" stop-color="#e2a532" stop-opacity=".75"/>
+          <stop offset="1" stop-color="#e2a532" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="1000" height="620" fill="url(#bg)"/>
+      <circle cx="790" cy="95" r="260" fill="url(#glow)" opacity=".75"/>
+      <circle cx="125" cy="545" r="280" fill="url(#glow)" opacity=".35"/>
+      <path d="M0 470 C220 380 380 570 620 440 C760 364 890 392 1000 352 V620 H0Z" fill="#080c14" opacity=".38"/>
+      
+          <g transform="translate(400 65)">
+            <path d="M52 150 H312 L290 350 H74 Z" fill="#f0c04b"/>
+            <path d="M95 150 C98 77, 158 48, 182 110 C207 49, 270 77, 269 150" fill="none" stroke="#f7e2a0" stroke-width="18" stroke-linecap="round"/>
+            <path d="M125 183 H240" stroke="#fff6d4" stroke-width="12" stroke-linecap="round" opacity=".8"/>
+            <rect x="190" y="205" width="84" height="84" rx="18" fill="#e2a532"/>
+            <path d="M42 238 H118 L108 350 H52 Z" fill="#7d68df"/>
+            <path d="M62 238 C64 205, 94 192, 99 238" fill="none" stroke="#c8bfff" stroke-width="10"/>
+          </g>
+      <g transform="translate(58 78)">
+        <rect width="320" height="46" rx="23" fill="#fff" opacity=".1"/>
+        <text x="22" y="30" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="2">TIENDAS Y COMERCIOS</text>
+        <text x="0" y="104" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="800">Tiendas y comercios</text>
+        <text x="0" y="145" fill="#d8deea" font-family="Arial,Helvetica,sans-serif" font-size="20">Catálogo, contacto y promociones</text>
+      </g>
+    </svg>

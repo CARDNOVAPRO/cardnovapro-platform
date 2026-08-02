@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+      <defs>
+        <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#21130d"/>
+          <stop offset="1" stop-color="#53301e"/>
+        </linearGradient>
+        <radialGradient id="glow">
+          <stop offset="0" stop-color="#f0953a" stop-opacity=".75"/>
+          <stop offset="1" stop-color="#f0953a" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="1000" height="620" fill="url(#bg)"/>
+      <circle cx="790" cy="95" r="260" fill="url(#glow)" opacity=".75"/>
+      <circle cx="125" cy="545" r="280" fill="url(#glow)" opacity=".35"/>
+      <path d="M0 470 C220 380 380 570 620 440 C760 364 890 392 1000 352 V620 H0Z" fill="#080c14" opacity=".38"/>
+      
+          <g transform="translate(390 74)">
+            <ellipse cx="180" cy="255" rx="170" ry="105" fill="#f2f0ea"/>
+            <ellipse cx="180" cy="250" rx="125" ry="72" fill="#fff"/>
+            <path d="M96 257 C119 197, 158 178, 191 190 C220 199, 249 230, 257 266 C211 292, 139 294, 96 257" fill="#d87335"/>
+            <circle cx="142" cy="225" r="22" fill="#5d9a53"/>
+            <circle cx="184" cy="217" r="18" fill="#efb23f"/>
+            <circle cx="223" cy="239" r="20" fill="#8dae50"/>
+            <path d="M57 115 L72 350" stroke="#d9dde5" stroke-width="18" stroke-linecap="round"/>
+            <path d="M303 118 L287 350" stroke="#d9dde5" stroke-width="18" stroke-linecap="round"/>
+          </g>
+      <g transform="translate(58 78)">
+        <rect width="320" height="46" rx="23" fill="#fff" opacity=".1"/>
+        <text x="22" y="30" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" letter-spacing="2">RESTAURANTES</text>
+        <text x="0" y="104" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="42" font-weight="800">Restaurantes</text>
+        <text x="0" y="145" fill="#d8deea" font-family="Arial,Helvetica,sans-serif" font-size="20">Menú, ubicación y reservaciones</text>
+      </g>
+    </svg>

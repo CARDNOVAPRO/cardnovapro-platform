@@ -1,19 +1,261 @@
-import DemoForm from "../components/DemoForm";
+
+import styles from "./home-v2.module.css";
 import Pricing from "../components/Pricing";
-const sectors=[
- {name:"Belleza y uñas",copy:"Agenda, catálogo, galería y reservas.",theme:"pink",emoji:"💅"},{name:"Barberías y salones",copy:"Especialistas, horarios y clientes frecuentes.",theme:"blue",emoji:"💈"},{name:"Consultorios",copy:"Perfil profesional, citas y seguimiento.",theme:"cyan",emoji:"🩺"},{name:"Restaurantes",copy:"Menú, ubicación, pedidos y reservaciones.",theme:"orange",emoji:"🍽️"},{name:"Servicios profesionales",copy:"Presentación, prospectos y seguimiento.",theme:"violet",emoji:"⚖️"},{name:"Tiendas y comercios",copy:"Catálogo, contacto, pagos y promociones.",theme:"amber",emoji:"🛍️"}
+const whatsapp =
+  "https://wa.me/526144089979?text=Hola%2C%20quiero%20conocer%20CARDNOVAPRO%20y%20ver%20una%20demostraci%C3%B3n.";
+
+const sectors = [
+  { icon: "✦", title: "Belleza y uñas", text: "Agenda, servicios, diseños, recordatorios y clientes recurrentes.", metric: "Reservas 24/7" },
+  { icon: "✂", title: "Barberías y salones", text: "Horarios por profesional, servicios, seguimiento y campañas.", metric: "Menos huecos" },
+  { icon: "＋", title: "Consultorios", text: "Citas, recordatorios, reputación, seguimiento y operación organizada.", metric: "Más confianza" },
+  { icon: "↗", title: "Servicios profesionales", text: "Cotizaciones, leads, CRM, documentos y seguimiento comercial.", metric: "Más cierres" },
 ];
-const steps=[{n:"01",t:"Diagnóstico",d:"Entendemos cómo trabajas, qué vendes y qué necesitas organizar.",icon:"◎"},{n:"02",t:"Dirección creativa",d:"Definimos una identidad visual exclusiva y una experiencia que no parece plantilla.",icon:"✦"},{n:"03",t:"Construcción",d:"Conectamos página, agenda, clientes, WhatsApp, pagos y panel.",icon:"⌁"},{n:"04",t:"Lanzamiento",d:"Publicamos, capacitamos y dejamos el sistema listo para operar.",icon:"↗"}];
-export default function Home(){return <main>
-<header className="nav"><a className="brand" href="#inicio"><img src="/logo-cardnovapro.png" alt="CARDNOVAPRO"/><span><b>CARDNOVA<span>PRO</span></b><small>ECOSISTEMAS DIGITALES PARA NEGOCIOS</small></span></a><nav><a href="#plataforma">Plataforma</a><a href="#soluciones">Soluciones</a><a href="#caso">Caso real</a><a href="#precios">Precios</a><a href="#novacoins">NovaCoins</a></nav><a className="nav-cta" href="#demo">Crear demo</a></header>
-<section id="inicio" className="hero"><div className="orb one"/><div className="orb two"/><div className="hero-copy"><span className="pill">● IMPLEMENTACIONES PERSONALIZADAS</span><div className="eyebrow">DISEÑO DIGITAL PARA NEGOCIOS REALES</div><h1>Tu negocio merece algo que <em>nadie más tenga.</em></h1><p>Diseñamos ecosistemas digitales únicos que convierten presencia, agenda, clientes, pagos y automatización en una sola experiencia.</p><div className="actions"><a href="#demo" className="primary">Quiero una demo</a><a href="https://wa.me/526144089979" className="secondary">Hablar por WhatsApp</a></div></div><div className="hero-stage"><div className="dashboard"><div className="dash-top"><b>CARDNOVAPRO</b><span>EN VIVO</span></div><h3>Hoy en tu negocio</h3><div className="metrics"><article><small>Citas hoy</small><strong>03</strong><span>2 confirmadas</span></article><article><small>Solicitudes</small><strong>05</strong><span>por revisar</span></article><article><small>Clientes activos</small><strong>128</strong><span>+18%</span></article></div><div className="timeline"><i/><i/><i/><i/><i/></div></div><div className="phone"><div className="phone-notch"/><div className="phone-card"><span>NAILS ART</span><b>Una Manita de Gato</b><small>Yenetzy Arellanes</small><button>Agendar cita</button></div></div></div></section>
-<section id="plataforma" className="section"><div className="eyebrow">PLATAFORMA CONECTADA</div><h2>Tu página vende confianza. Tu plataforma sostiene la operación.</h2><div className="platform-grid">{["Presencia digital","Agenda inteligente","Clientes conectados","Atención automatizada","Panel administrativo","Actividad y resultados"].map((x,i)=><article key={x}><span>0{i+1}</span><h3>{x}</h3><p>{["Marca, dominio, servicios, galería, ubicación, reseñas y QR.","Disponibilidad, reservas, confirmaciones y recordatorios.","Historial, notas, solicitudes y seguimiento en un solo lugar.","Mensajes, respuestas y renovaciones con menos tareas manuales.","Servicios, precios, contenido, horarios y configuración.","Visitas, citas, pagos y decisiones basadas en datos."][i]}</p></article>)}</div></section>
-<section id="soluciones" className="section dark"><div className="eyebrow">DEMOSTRACIONES POR GIRO</div><h2>El cliente no imagina: ve cómo podría funcionar su negocio.</h2><div className="sector-grid">{sectors.map(s=><article key={s.name} className={`sector ${s.theme}`}><div className="sector-visual"><span>{s.emoji}</span><div className="mini-ui"><i/><i/><i/></div></div><h3>{s.name}</h3><p>{s.copy}</p><a href="#demo">Explorar solución ↗</a></article>)}</div></section>
-<section id="caso" className="case"><div className="case-copy"><div className="eyebrow">CASO REAL · UNA MANITA DE GATO</div><h2>Una identidad propia, información real y una agenda lista para crecer.</h2><p>Portada oficial, precios por largo, horarios definidos, WhatsApp, Instagram, ubicación y reglas de reservación.</p><div className="case-facts"><span><b>Propietaria</b>Yenetzy Arellanes</span><span><b>Agenda</b>L–V: 10:00, 15:00 y 18:00</span><span><b>Sábado</b>10:00</span><span><b>Desde</b>$300 MXN</span></div></div><div className="case-art"><img src="/una-manita-portada.jpg" alt="Portada original de Una Manita de Gato"/><div className="case-overlay"><b>Una Manita de Gato</b><span>Agenda · Galería · WhatsApp · Ubicación</span></div></div></section>
-<section className="section"><div className="eyebrow">UN PROCESO CLARO</div><h2>De tu idea a una plataforma lista para operar.</h2><div className="steps">{steps.map(s=><article key={s.n}><div className="step-icon">{s.icon}</div><strong>{s.n}</strong><h3>{s.t}</h3><p>{s.d}</p></article>)}</div></section>
-<section id="demo" className="demo-section"><div><div className="eyebrow">DEMO AUTOMATIZADA</div><h2>Genera un prospecto, guarda sus datos y recibe el aviso.</h2><p>El formulario crea un folio, registra la solicitud en Supabase cuando esté configurado y abre el aviso para tu WhatsApp.</p></div><DemoForm/></section>
-<section id="novacoins" className="section dark"><div className="eyebrow">FIDELIDAD CARDNOVAPRO</div><h2>NovaCoins, referidos e insignias que premian la permanencia.</h2><div className="badges">{[["★","Cliente Fundador"],["↗","Embajador"],["♛","Embajador Elite"],["✦","Cliente 5 estrellas"],["∞","Cliente constante"],["⚡","Innovador"]].map(([i,t])=><article key={t}><span>{i}</span><h3>{t}</h3></article>)}</div></section>
-<Pricing/>
-<section className="cta"><div><div className="eyebrow">LISTO PARA LANZAR</div><h2>Tu primer cliente puede llegar hoy.</h2><p>Activa tu demo, conecta pagos y empieza a construir una cartera de clientes fundadores.</p></div><a href="#demo">Crear demostración ↗</a></section>
-<footer><div className="brand"><img src="/logo-cardnovapro.png" alt="CARDNOVAPRO"/><span><b>CARDNOVAPRO</b><small>Ecosistemas digitales para negocios</small></span></div><p>WhatsApp: 614 408 9979 · Chihuahua, México</p></footer>
-</main>}
+
+const capabilities = [
+  ["01", "Presencia que convierte", "Tarjeta digital, sitio, QR, reseñas, ubicación y llamados a la acción."],
+  ["02", "Agenda inteligente", "Disponibilidad, reservas, confirmaciones, lista de espera y recordatorios."],
+  ["03", "CRM sencillo", "Prospectos, clientes, historial, notas, oportunidades y seguimiento."],
+  ["04", "NovaQuote AI", "Convierte solicitudes, catálogos y Excel en cotizaciones listas para revisar y enviar."],
+  ["05", "WhatsApp inteligente", "Automatiza confirmaciones, seguimiento, reactivación y atención con reglas claras."],
+  ["06", "Indicadores accionables", "No solo métricas: CARDNOVAPRO te dice qué necesita atención hoy."],
+];
+
+const steps = [
+  ["01", "Diagnóstico", "Entendemos cómo trabaja tu negocio, qué vendes y dónde pierdes tiempo."],
+  ["02", "Configuración", "Adaptamos CARDNOVAPRO a tus servicios, horarios, marca y reglas."],
+  ["03", "Activación", "Publicamos tu experiencia digital y conectamos tus canales."],
+  ["04", "Optimización", "Medimos resultados y automatizamos lo que realmente aporta valor."],
+];
+
+function LogoMark() {
+  return (
+    <span className={styles.logoMark} aria-hidden="true">
+      <svg viewBox="0 0 48 48">
+        <defs>
+          <linearGradient id="logoGradient" x1="0" x2="1" y1="0" y2="1">
+            <stop offset="0%" stopColor="#30d5ff" />
+            <stop offset="52%" stopColor="#6e7cff" />
+            <stop offset="100%" stopColor="#b263ff" />
+          </linearGradient>
+        </defs>
+        <rect x="3" y="3" width="42" height="42" rx="13" fill="url(#logoGradient)" />
+        <path d="M31.8 16.8c-2.2-2-4.9-3-7.8-3-6.1 0-10.8 4.5-10.8 10.2S17.9 34.2 24 34.2c3.3 0 6.4-1.2 8.5-3.5l-4-3.5c-1.1 1.1-2.6 1.7-4.4 1.7-3.1 0-5.4-2.1-5.4-4.9s2.3-4.9 5.4-4.9c1.6 0 3 .5 4.1 1.5l3.6-3.8Z" fill="white" />
+      </svg>
+    </span>
+  );
+}
+
+function CheckIcon() {
+  return (
+    <svg className={styles.inlineIcon} viewBox="0 0 20 20" aria-hidden="true">
+      <path d="m4 10.2 3.4 3.4L16 5.8" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  );
+}
+
+export default function Home() {
+  return (
+    <main className={styles.page}>
+      <header className={styles.header}>
+        <div className={styles.headerInner}>
+          <a className={styles.brand} href="#inicio">
+            <LogoMark />
+            <span>
+              <strong>CARDNOVAPRO</strong>
+              <small>Soluciones digitales para negocios</small>
+            </span>
+          </a>
+          <nav className={styles.nav} aria-label="Navegación principal">
+            <a href="#plataforma">Plataforma</a>
+            <a href="#soluciones">Soluciones</a>
+            <a href="#caso-real">Caso real</a>
+            <a href="#precios">Precios</a>
+          </nav>
+          <a className={styles.headerCta} href={whatsapp} target="_blank" rel="noreferrer">Solicitar demo</a>
+        </div>
+      </header>
+
+      <section id="inicio" className={styles.hero}>
+        <div className={styles.heroGlow} />
+        <div className={styles.heroGrid}>
+          <div className={styles.heroCopy}>
+            <div className={styles.kicker}><span className={styles.statusDot} />TU NEGOCIO, CONECTADO DE VERDAD</div>
+            <h1>Gestiona citas, clientes y seguimiento<span> desde un solo lugar.</span></h1>
+            <p className={styles.heroLead}>
+              CARDNOVAPRO convierte tu presencia digital en una herramienta de ventas:
+              agenda 24/7, automatiza tareas, organiza clientes y te muestra qué necesita atención hoy.
+            </p>
+            <div className={styles.heroActions}>
+              <a className={styles.primaryButton} href="#demo">Ver cómo funciona <span>→</span></a>
+              <a className={styles.secondaryButton} href={whatsapp} target="_blank" rel="noreferrer">Hablar con un asesor</a>
+            </div>
+            <div className={styles.trustRow}>
+              <span><CheckIcon /> Configuración personalizada</span>
+              <span><CheckIcon /> Sin instalar apps</span>
+              <span><CheckIcon /> Soporte en español</span>
+            </div>
+          </div>
+
+          <div className={styles.productStage}>
+            <div className={styles.dashboard}>
+              <div className={styles.dashboardTop}>
+                <div><span className={styles.miniLabel}>Hoy · Vista general</span><strong>Buenos días, Carlos</strong></div>
+                <span className={styles.livePill}>● En línea</span>
+              </div>
+              <div className={styles.metrics}>
+                <div><span>Citas</span><strong>8</strong><small>+18% esta semana</small></div>
+                <div><span>Cotizaciones</span><strong>3</strong><small>2 requieren seguimiento</small></div>
+                <div><span>Conversaciones</span><strong>12</strong><small>4 nuevas</small></div>
+                <div><span>Ingreso estimado</span><strong>$8,450</strong><small>+12% vs. semana pasada</small></div>
+              </div>
+              <div className={styles.dashboardBody}>
+                <div className={styles.calendarPanel}>
+                  <div className={styles.panelHead}><strong>Agenda de hoy</strong><span>Jueves 6</span></div>
+                  <div className={styles.appointment}><b>10:00</b><span>María González<small>Uñas esculturales</small></span><em>Confirmada</em></div>
+                  <div className={styles.appointment}><b>15:00</b><span>Laura Martínez<small>Diseño personalizado</small></span><em className={styles.pending}>Pendiente</em></div>
+                  <div className={styles.appointment}><b>18:00</b><span>Ana Rodríguez<small>Retoque</small></span><em>Confirmada</em></div>
+                </div>
+                <div className={styles.aiPanel}>
+                  <div className={styles.aiTitle}><span className={styles.aiOrb}>✦</span><div><strong>Nova AI</strong><small>Resumen de hoy</small></div></div>
+                  <p>Hay <b>5 clientes sin seguimiento</b> y <b>2 espacios disponibles mañana</b>.</p>
+                  <button type="button">Ver oportunidades</button>
+                </div>
+              </div>
+            </div>
+
+            <div className={styles.mobileCard}>
+              <div className={styles.mobileTop}>
+                <img src="/logo-una-manita-de-gato.png" alt="Una Manita de Gato" />
+                <div><strong>Una Manita de Gato</strong><span>Nails Art · Chihuahua</span></div>
+              </div>
+              <div className={styles.mobileRating}>★★★★★ <span>5.0</span></div>
+              <div className={styles.mobileButtons}><button type="button">WhatsApp</button><button type="button">Agendar</button></div>
+              <div className={styles.mobileNext}><span>Próxima disponibilidad</span><strong>Hoy · 18:00</strong></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="soluciones" className={styles.lightSection}>
+        <div className={styles.sectionInner}>
+          <div className={styles.sectionIntro}>
+            <span className={styles.lightEyebrow}>SOLUCIONES POR SECTOR</span>
+            <h2>Una plataforma que se adapta a cómo trabajas.</h2>
+            <p>No vendemos una plantilla genérica. Configuramos la experiencia según tu operación, servicios y clientes.</p>
+          </div>
+          <div className={styles.sectorGrid}>
+            {sectors.map((sector) => (
+              <article className={styles.sectorCard} key={sector.title}>
+                <span className={styles.sectorIcon}>{sector.icon}</span>
+                <div><h3>{sector.title}</h3><p>{sector.text}</p></div>
+                <small>{sector.metric} <b>→</b></small>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="plataforma" className={styles.platformSection}>
+        <div className={styles.sectionInner}>
+          <div className={styles.platformIntro}>
+            <span className={styles.darkEyebrow}>UN ECOSISTEMA, NO OTRA APP</span>
+            <h2>Todo lo que antes estaba separado, ahora trabaja junto.</h2>
+            <p>Cada módulo comparte datos, contexto y automatizaciones. Cuando llega un cliente, CARDNOVAPRO puede acompañarlo desde el primer contacto hasta la renovación.</p>
+          </div>
+          <div className={styles.capabilityGrid}>
+            {capabilities.map(([number, title, text]) => (
+              <article className={styles.capability} key={number}>
+                <span>{number}</span><h3>{title}</h3><p>{text}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="demo" className={styles.demoSection}>
+        <div className={styles.sectionInner}>
+          <div className={styles.demoHeader}>
+            <span className={styles.lightEyebrow}>INTELIGENCIA QUE SÍ AYUDA</span>
+            <h2>No necesitas más datos. Necesitas saber qué hacer con ellos.</h2>
+          </div>
+          <div className={styles.demoGrid}>
+            <article className={styles.insightCard}>
+              <div className={styles.insightHeader}><span className={styles.aiOrbLarge}>✦</span><div><small>Nova Insights</small><strong>Prioridades de hoy</strong></div></div>
+              <div className={styles.insightList}>
+                <p><b>5</b><span>Clientes cotizaron y aún no reciben seguimiento.</span><button type="button">Contactar</button></p>
+                <p><b>2</b><span>Espacios disponibles mañana con alta demanda histórica.</span><button type="button">Promocionar</button></p>
+                <p><b>3</b><span>Cotizaciones tienen alta intención de compra.</span><button type="button">Revisar</button></p>
+              </div>
+            </article>
+            <article className={styles.quoteCard}>
+              <div className={styles.quoteBadge}>NOVAQUOTE AI</div>
+              <h3>De un mensaje a una cotización en minutos.</h3>
+              <p>Extrae productos, cantidades y necesidades del cliente. Cruza la solicitud con tu catálogo y prepara una propuesta lista para revisión.</p>
+              <div className={styles.quoteFlow}><span>WhatsApp</span><i>→</i><span>Catálogo</span><i>→</i><span>IA</span><i>→</i><span>PDF</span></div>
+              <small>Los precios y cálculos se validan con reglas del negocio antes de enviar.</small>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section className={styles.processSection}>
+        <div className={styles.sectionInner}>
+          <div className={styles.sectionIntro}><span className={styles.lightEyebrow}>DE TU IDEA A UNA PLATAFORMA</span><h2>Un proceso claro. Sin improvisaciones.</h2></div>
+          <div className={styles.stepsGrid}>
+            {steps.map(([number, title, text]) => (
+              <article key={number} className={styles.stepCard}><span>{number}</span><h3>{title}</h3><p>{text}</p></article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="caso-real" className={styles.caseSection}>
+        <div className={styles.sectionInner}>
+          <div className={styles.caseGrid}>
+            <div className={styles.caseCopy}>
+              <span className={styles.caseEyebrow}>CASO REAL · CHIHUAHUA</span>
+              <h2>Una Manita de Gato</h2>
+              <p>El primer caso demostrativo de CARDNOVAPRO integra presencia digital, servicios, agenda por horarios, WhatsApp y una experiencia diseñada para convertir visitas en citas.</p>
+              <div className={styles.caseBullets}>
+                <span><CheckIcon /> Portada y marca propia</span>
+                <span><CheckIcon /> Horarios configurados</span>
+                <span><CheckIcon /> Servicios y precios</span>
+                <span><CheckIcon /> Contacto y reservas</span>
+              </div>
+              <a href={whatsapp} target="_blank" rel="noreferrer" className={styles.caseButton}>Quiero una experiencia así</a>
+            </div>
+            <div className={styles.caseVisual}>
+              <div className={styles.casePhone}>
+                <img className={styles.caseLogo} src="/logo-una-manita-de-gato.png" alt="Logo Una Manita de Gato" />
+                <span className={styles.caseMini}>NAILS ART</span>
+                <h3>Una Manita de Gato</h3>
+                <div className={styles.caseStars}>★★★★★</div>
+                <p>Diseños personalizados creados especialmente para ti.</p>
+                <div className={styles.caseActions}><button type="button">WhatsApp</button><button type="button">Ubicación</button><button type="button">Instagram</button></div>
+                <button className={styles.caseBook} type="button">Agendar mi cita</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <Pricing />
+
+      <section className={styles.finalCta}>
+        <div className={styles.finalCtaInner}>
+          <span>EL SIGUIENTE PASO DE TU NEGOCIO</span>
+          <h2>Deja de administrar todo por separado.</h2>
+          <p>Descubre cómo CARDNOVAPRO puede organizar tu presencia digital, citas, clientes y seguimiento.</p>
+          <div><a href={whatsapp} target="_blank" rel="noreferrer">Solicitar demostración</a><a href="#precios">Ver planes</a></div>
+        </div>
+      </section>
+
+      <footer className={styles.footer}>
+        <div className={styles.footerInner}>
+          <a className={styles.brand} href="#inicio"><LogoMark /><span><strong>CARDNOVAPRO</strong><small>Soluciones digitales para negocios</small></span></a>
+          <p>© 2026 CARDNOVAPRO. Chihuahua, México.</p>
+        </div>
+      </footer>
+    </main>
+  );
+}

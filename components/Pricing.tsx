@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 
-type BillingPeriod = "monthly" | "annual";
+type Billing = "monthly" | "annual";
 
 type Plan = {
   id: string;
@@ -13,12 +13,6 @@ type Plan = {
   normalA: number;
   featured?: boolean;
   features: string[];
-};
-
-type PaymentResponse = {
-  checkoutUrl?: string;
-  sandboxUrl?: string;
-  error?: string;
 };
 
 const plans: Plan[] = [
@@ -70,14 +64,14 @@ const plans: Plan[] = [
 ];
 
 export default function Pricing() {
-  const [billing, setBilling] = useState<BillingPeriod>("monthly");
+  const [billing, setBilling] = useState<Billing>("monthly");
   const [busy, setBusy] = useState("");
 
-  async function pay(planId: string) {
-    setBusy(planId);
+  async function pay(id: string) {
+    setBusy(id);
 
     try {
-      const email = window.prompt("Correo para el pago:")?.trim() ?? "";
+      const email = window.prompt("Correo para el pago:")?.trim() || "";
 
       if (!email) {
         return;
@@ -89,32 +83,34 @@ export default function Pricing() {
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
-          plan: planId,
+          plan: id,
           billing,
           email,
         }),
       });
 
-      const data = (await response.json()) as PaymentResponse;
+      const data = await response.json();
 
       if (!response.ok) {
-        throw new Error(data.error || "No se pudo iniciar el pago");
+        throw new Error(
+          data?.error || "No se pudo iniciar el pago"
+        );
       }
 
-      const checkoutUrl = data.checkoutUrl || data.sandboxUrl;
+      const checkoutUrl =
+        data?.checkoutUrl || data?.sandboxUrl;
 
       if (!checkoutUrl) {
-        throw new Error("No se recibió una dirección de pago válida");
+        throw new Error("No se recibió la URL de pago");
       }
 
       window.location.assign(checkoutUrl);
     } catch (error) {
-      const message =
+      window.alert(
         error instanceof Error
           ? error.message
-          : "No se pudo iniciar el pago";
-
-      window.alert(message);
+          : "No se pudo iniciar el pago"
+      );
     } finally {
       setBusy("");
     }
@@ -122,14 +118,18 @@ export default function Pricing() {
 
   return (
     <section id="precios" className="section">
-      <div className="eyebrow">PRECIOS DE LANZAMIENTO</div>
+      <div className="eyebrow">
+        PRECIOS DE LANZAMIENTO
+      </div>
 
       <h2>Un plan claro para cada etapa.</h2>
 
       <div className="billing">
         <button
           type="button"
-          className={billing === "monthly" ? "active" : ""}
+          className={
+            billing === "monthly" ? "active" : ""
+          }
           onClick={() => setBilling("monthly")}
         >
           Mensual
@@ -137,7 +137,9 @@ export default function Pricing() {
 
         <button
           type="button"
-          className={billing === "annual" ? "active" : ""}
+          className={
+            billing === "annual" ? "active" : ""
+          }
           onClick={() => setBilling("annual")}
         >
           Anual · mayor ahorro
@@ -146,51 +148,68 @@ export default function Pricing() {
 
       <div className="price-grid">
         {plans.map((plan) => {
-          const currentPrice =
-            billing === "monthly" ? plan.monthly : plan.annual;
+          const current =
+            billing === "monthly"
+              ? plan.monthly
+              : plan.annual;
 
-          const normalPrice =
-            billing === "monthly" ? plan.normalM : plan.normalA;
+          const normal =
+            billing === "monthly"
+              ? plan.normalM
+              : plan.normalA;
 
-          const savings = normalPrice - currentPrice;
-          const isBusy = busy === plan.id;
+          const saving = normal - current;
 
           return (
             <article
               key={plan.id}
-              className={`price-card ${plan.featured ? "featured" : ""}`}
+              className={`price-card ${
+                plan.featured ? "featured" : ""
+              }`}
             >
               {plan.featured && (
-                <span className="recommended">RECOMENDADO</span>
+                <span className="recommended">
+                  RECOMENDADO
+                </span>
               )}
 
               <h3>{plan.name}</h3>
 
-              <del>${normalPrice.toLocaleString("es-MX")}</del>
+              <del>
+                ${normal.toLocaleString("es-MX")}
+              </del>
 
               <div className="price">
-                ${currentPrice.toLocaleString("es-MX")}
+                ${current.toLocaleString("es-MX")}
                 <small>
-                  /{billing === "monthly" ? "mes" : "año"}
+                  /
+                  {billing === "monthly"
+                    ? "mes"
+                    : "año"}
                 </small>
               </div>
 
               <p className="saving">
-                Ahorras ${savings.toLocaleString("es-MX")}
+                Ahorras $
+                {saving.toLocaleString("es-MX")}
               </p>
 
               <ul>
                 {plan.features.map((feature) => (
-                  <li key={feature}>✓ {feature}</li>
+                  <li key={feature}>
+                    ✓ {feature}
+                  </li>
                 ))}
               </ul>
 
               <button
                 type="button"
                 onClick={() => pay(plan.id)}
-                disabled={isBusy}
+                disabled={busy === plan.id}
               >
-                {isBusy ? "Abriendo pago…" : "Contratar"}
+                {busy === plan.id
+                  ? "Abriendo pago…"
+                  : "Contratar"}
               </button>
             </article>
           );
